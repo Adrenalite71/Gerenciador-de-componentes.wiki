@@ -8,6 +8,7 @@ Nesta Wiki, você encontrará toda a documentação técnica necessária para en
 
 ## 📚 Índice da Documentação
 
-*   [Como Funciona a Lojinha Dinâmica](Como-Funciona-a-Lojinha-Dinâmica)
-*   [Como Criar o seu Próprio Pack (Guia JSON)](Como-Criar-o-seu-Próprio-Pack-(Guia-JSON))
-*   [RoadMap (O Futuro do Projeto)](RoadMap-(O-Futuro-do-Projeto))
+
+* [[Como Funciona a Lojinha Dinâmica]]
+* [[Como Criar o seu Próprio Pack (Guia JSON)]]
+* [[RoadMap (O Futuro do Projeto)]]
