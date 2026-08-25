@@ -11,4 +11,4 @@ Nesta Wiki, você encontrará toda a documentação técnica necessária para en
 
 * [[Como Funciona a Lojinha Dinâmica]]
 * [[Como Criar o seu Próprio Pack (Guia JSON)]]
-* [[RoadMap (O Futuro do Projeto)]]
+* [[RoadMap e Funcionalidades Futuras]]
