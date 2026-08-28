@@ -16,9 +16,9 @@ Para que um pacote de componentes seja processado corretamente pelo motor do apl
 
 ================================
 
-──────────────────────────────────────
-TRANSISTOR
-──────────────────────────────────────
+⚡ TRANSISTOR
+Estrutura de Dados:
+
 {
     "Categoria": "Transistor",
     "Tipo": "BJT | MOSFET | Darlington | IGBT",
@@ -28,12 +28,16 @@ TRANSISTOR
     "Corrente Máx (IC/ID)": "texto livre (ex: 40A)"
 }
 
-Regras:
-  - Se Tipo = "IGBT", Polaridade deve ser "-"
-  - Se Tipo = "BJT" ou "Darlington", Polaridade = "NPN" ou "PNP"
-  - Se Tipo = "MOSFET", Polaridade = "Canal N" ou "Canal P"
+📌 Regras Específicas:
 
-Exemplo real:
+Se o Tipo = IGBT, a Polaridade deve ser -.
+
+Se o Tipo = BJT ou Darlington, a Polaridade deve ser NPN ou PNP.
+
+Se o Tipo = MOSFET, a Polaridade deve ser Canal N ou Canal P.
+
+✅ Exemplo Real:
+
 {
     "ikw40n120h3": {
         "Categoria": "Transistor",
@@ -45,10 +49,9 @@ Exemplo real:
     }
 }
 
+🧠 CI (CIRCUITO INTEGRADO)
+Estrutura de Dados:
 
-──────────────────────────────────────
-CI (CIRCUITO INTEGRADO)
-──────────────────────────────────────
 {
     "Categoria": "CI (Circuito Integrado)",
     "Família": "Analógico | Digital | Microcontrolador | Driver/Potência | Comunicação | Memória | Outro",
@@ -58,16 +61,24 @@ CI (CIRCUITO INTEGRADO)
     "Encapsulamento": "texto livre (ex: PDIP-8, SOIC-14, LQFP-80)"
 }
 
-Opções de "Função" por "Família":
-  Analógico        → Amp-Op, Timer, Regulador de Tensão, Comparador, Referência de Tensão, Outro
-  Digital          → Porta Lógica, Flip-Flop, Shift Register, Contador, Outro
-  Microcontrolador → MCU 8-bit, MCU 16-bit, MCU 32-bit, DSP, Outro
-  Driver/Potência  → Gate Driver, Ponte H / Motor, Display Driver, Outro
-  Comunicação      → Transceptor (RS-485/CAN/etc), Expansor de I/O, Isolador Digital, Outro
-  Memória          → EEPROM, Flash, SRAM, Outro
-  Outro            → Específico/Outro
+📌 Opções de "Função" por "Família":
 
-Exemplo real:
+Analógico: Amp-Op, Timer, Regulador de Tensão, Comparador, Referência de Tensão, Outro
+
+Digital: Porta Lógica, Flip-Flop, Shift Register, Contador, Outro
+
+Microcontrolador: MCU 8-bit, MCU 16-bit, MCU 32-bit, DSP, Outro
+
+Driver/Potência: Gate Driver, Ponte H / Motor, Display Driver, Outro
+
+Comunicação: Transceptor (RS-485/CAN/etc), Expansor de I/O, Isolador Digital, Outro
+
+Memória: EEPROM, Flash, SRAM, Outro
+
+Outro: Específico/Outro
+
+✅ Exemplo Real:
+
 {
     "ir2110pbf": {
         "Categoria": "CI (Circuito Integrado)",
@@ -79,10 +90,9 @@ Exemplo real:
     }
 }
 
+📡 SENSOR
+Estrutura de Dados:
 
-──────────────────────────────────────
-SENSOR
-──────────────────────────────────────
 {
     "Categoria": "Sensor",
     "Tipo": "Temp/Umidade | Distância/Ultrassom | Presença/PIR | Acelerômetro/Giro | Tensão/Corrente | Indutivo | Capacitivo | Fotoelétrico | Outro",
@@ -92,11 +102,14 @@ SENSOR
     "Corrente Máx (mA)": "texto livre (ex: 15mA)"
 }
 
-Regras:
-  - "Estado do Contato" só se aplica quando "Sinal de Interface" = "NPN" ou "PNP"
-  - Para outros sinais, usar "-"
+📌 Regras Específicas:
 
-Exemplo real:
+Estado do Contato só se aplica quando Sinal de Interface = NPN ou PNP.
+
+Para outros sinais, utilizar o traço -.
+
+✅ Exemplo Real:
+
 {
     "acs758lcb-100b-pff-t": {
         "Categoria": "Sensor",
@@ -108,10 +121,9 @@ Exemplo real:
     }
 }
 
+🔆 OPTOACOPLADOR
+Estrutura de Dados:
 
-──────────────────────────────────────
-OPTOACOPLADOR
-──────────────────────────────────────
 {
     "Categoria": "Optoacoplador",
     "Tipo de Saída": "Fototransistor | Fotodarlington | Fototriac (Zero-Cross) | Fototriac (Random) | Saída Lógica/Rápida | Outro",
@@ -120,7 +132,8 @@ OPTOACOPLADOR
     "Encapsulamento": "texto livre (ex: DIP-4, DIP-8)"
 }
 
-Exemplo real:
+✅ Exemplo Real:
+
 {
     "pc817": {
         "Categoria": "Optoacoplador",
@@ -131,10 +144,9 @@ Exemplo real:
     }
 }
 
+🔀 DIODO
+Estrutura de Dados:
 
-──────────────────────────────────────
-DIODO
-──────────────────────────────────────
 {
     "Categoria": "Diodo",
     "Tipo": "Retificador | Schottky | Zener | Sinal",
@@ -143,7 +155,8 @@ DIODO
     "Corrente Máx (A)": "texto livre (ex: 1A)"
 }
 
-Exemplo real:
+✅ Exemplo Real:
+
 {
     "1n4007": {
         "Categoria": "Diodo",
@@ -154,10 +167,9 @@ Exemplo real:
     }
 }
 
+🌉 PONTE RETIFICADORA
+Estrutura de Dados:
 
-──────────────────────────────────────
-PONTE RETIFICADORA
-──────────────────────────────────────
 {
     "Categoria": "Ponte Retificadora",
     "Fases": "Monofásica | Trifásica",
@@ -166,7 +178,8 @@ PONTE RETIFICADORA
     "Corrente Máx (A)": "texto livre (ex: 25A)"
 }
 
-Exemplo real:
+✅ Exemplo Real:
+
 {
     "gbj2510-f": {
         "Categoria": "Ponte Retificadora",
@@ -177,10 +190,9 @@ Exemplo real:
     }
 }
 
+🧲 RELÉ
+Estrutura de Dados:
 
-──────────────────────────────────────
-RELÉ
-──────────────────────────────────────
 {
     "Categoria": "Relé",
     "Tipo": "Eletromecânico | Estado Sólido (SSR) | Reed | Módulo | Outro",
@@ -189,7 +201,8 @@ RELÉ
     "Corrente Máx dos Contatos (A)": "texto livre (ex: 10A)"
 }
 
-Exemplo real:
+✅ Exemplo Real:
+
 {
     "alfg2pf12": {
         "Categoria": "Relé",
@@ -200,10 +213,9 @@ Exemplo real:
     }
 }
 
+🧩 MÓDULO
+Estrutura de Dados:
 
-──────────────────────────────────────
-MÓDULO
-──────────────────────────────────────
 {
     "Categoria": "Módulo",
     "Tipo de Módulo": "Driver de Motor | Relé/Comutação | Comunicação (RF/WiFi) | Conversor DC-DC | Display | Áudio | Outro",
@@ -212,7 +224,8 @@ MÓDULO
     "Função/Aplicação": "texto livre (ex: Controle Ponte H Motores DC)"
 }
 
-Exemplo real:
+✅ Exemplo Real:
+
 {
     "esp-wroom-32d": {
         "Categoria": "Módulo",
@@ -223,10 +236,9 @@ Exemplo real:
     }
 }
 
+〰️ RESISTOR PTH
+Estrutura de Dados:
 
-──────────────────────────────────────
-RESISTOR PTH
-──────────────────────────────────────
 {
     "Categoria": "Resistor PTH",
     "Método de Entrada": "Entrada Direta",
@@ -235,10 +247,12 @@ RESISTOR PTH
     "Potência / Tamanho": "texto livre (ex: 1/4W, 5W / Cimento)"
 }
 
-Regras:
-  - "Método de Entrada" deve ser SEMPRE "Entrada Direta" nos packs
+📌 Regras Específicas:
 
-Exemplo real:
+Método de Entrada deve ser SEMPRE "Entrada Direta" nos packs.
+
+✅ Exemplo Real:
+
 {
     "sqp500jb-10r": {
         "Categoria": "Resistor PTH",
@@ -249,10 +263,9 @@ Exemplo real:
     }
 }
 
+➖ RESISTOR SMD
+Estrutura de Dados:
 
-──────────────────────────────────────
-RESISTOR SMD
-──────────────────────────────────────
 {
     "Categoria": "Resistor SMD",
     "Código SMD": "texto livre (ex: 1002, 4701)",
@@ -260,7 +273,8 @@ RESISTOR SMD
     "Encapsulamento (ex: 0805)": "texto livre (ex: 0402, 0603, 0805, 1206)"
 }
 
-Exemplo real:
+✅ Exemplo Real:
+
 {
     "rc1206fr-0710kl": {
         "Categoria": "Resistor SMD",
@@ -270,10 +284,9 @@ Exemplo real:
     }
 }
 
+🔋 CAPACITOR PTH
+Estrutura de Dados:
 
-──────────────────────────────────────
-CAPACITOR PTH
-──────────────────────────────────────
 {
     "Categoria": "Capacitor PTH",
     "Tipo": "Eletrolítico | Cerâmico | Poliéster | Tântalo | Mica | Filme | Outro",
@@ -282,7 +295,8 @@ CAPACITOR PTH
     "Encapsulamento/Tipo": "texto livre (ex: Radial, Radial Boxed (4 pinos))"
 }
 
-Exemplo real:
+✅ Exemplo Real:
+
 {
     "b32778g0306k000": {
         "Categoria": "Capacitor PTH",
@@ -293,10 +307,9 @@ Exemplo real:
     }
 }
 
+🧊 CAPACITOR SMD
+Estrutura de Dados:
 
-──────────────────────────────────────
-CAPACITOR SMD
-──────────────────────────────────────
 {
     "Categoria": "Capacitor SMD",
     "Código SMD": "texto livre (ex: 104, 10µF)",
@@ -304,7 +317,8 @@ CAPACITOR SMD
     "Encapsulamento/Tipo": "texto livre (ex: 0805 / Cerâmico Multicamada (MLCC))"
 }
 
-Exemplo real:
+✅ Exemplo Real:
+
 {
     "cl31b106kohvpne": {
         "Categoria": "Capacitor SMD",
@@ -314,10 +328,9 @@ Exemplo real:
     }
 }
 
+🌀 INDUTOR
+Estrutura de Dados:
 
-──────────────────────────────────────
-INDUTOR
-──────────────────────────────────────
 {
     "Categoria": "Indutor",
     "Indutância (ex: 10µH)": "texto livre (ex: 100µH, 10mH)",
@@ -325,7 +338,8 @@ INDUTOR
     "Encapsulamento": "texto livre (ex: PTH Toroidal, SMD 1210)"
 }
 
-Exemplo real:
+✅ Exemplo Real:
+
 {
     "2300ht-100-h-rc": {
         "Categoria": "Indutor",
