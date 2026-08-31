@@ -11,8 +11,8 @@ Bem-vindo ao repositório de expansão do **Component Inventory App**. Copie o *
 ### 🔌 Fontes Chaveadas - SMPS (Em Breve)
 **Descrição:** Controladores PWM, optoacopladores de feedback, MOSFETs de chaveamento primário e diodos Schottky.
 * **Quantidade:** 50 itens
-* **Status:** Aguardando geração
-
+* **Link Direto (RAW):** https://[raw.githubusercontent.com/Adrenalite71/Gerenciador-de-componentes/refs/heads/master/packs/Fontes_Chaveadas_(SMPS).json](https://raw.githubusercontent.com/Adrenalite71/Gerenciador-de-componentes/refs/heads/master/packs/Fontes_Chaveadas_(SMPS).json)
+* **Criado em:** Agosto/2026
 ### 🤖 Automação e IoT (Em Breve)
 **Descrição:** Ecossistema de reparo para ESP32/Arduino, módulos de relé, sensores e conversores lógicos.
 * **Quantidade:** 50 itens
