@@ -5,7 +5,7 @@ Bem-vindo ao repositório de expansão do **Component Inventory App**. Copie o *
 ### ⚡ Inversores de Tensão e Frequência (v1.0)
 **Descrição:** Coleção focada em manutenção pesada (IGBTs, Gate Drivers, Varistores, Diodos Rápidos SMD).
 * **Quantidade:** 50 itens
-* **Link Direto (RAW):** `https://[raw.githubusercontent.com/Adrenalite71/Gerenciador-de-componentes/refs/heads/master/packs/pack_inversores.json](https://raw.githubusercontent.com/Adrenalite71/Gerenciador-de-componentes/refs/heads/master/packs/pack_inversores.json)`
+* **Link Direto (RAW):** https://[raw.githubusercontent.com/Adrenalite71/Gerenciador-de-componentes/refs/heads/master/packs/pack_inversores.json](https://raw.githubusercontent.com/Adrenalite71/Gerenciador-de-componentes/refs/heads/master/packs/pack_inversores.json)
 * **Criado em:** Agosto/2026
 
 ### 🔌 Fontes Chaveadas - SMPS (Em Breve)
